@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+h1 {
+    margin-bottom: 20px;
+    font-size: 32px;
+}
+
+.gameBoard {
+    width: 600px;
+    height: 600px;
+    background-color: #161616;
+    border: 2px solid #fff;
+    display: grid;
+    grid-template-columns: repeat(30, 1fr);
+    grid-template-rows: repeat(30, 1fr);
+    gap: 1px;
+    margin-bottom: 20px;
+    padding: 1px;
+}
+
+.cell {
+    background-color: #161616;
+    border: none;
+}
+
+.cell.snake {
+    background-color: #fff;
+}
+
+.cell.food {
+    background-color: #ff0000;
+}
+
+.controls {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: transparent;
+    color: #fff;
+    border: 2px solid #fff;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: all 0.3s;
+}
+
+button:hover {
+    background-color: #fff;
+    color: #000;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+.score {
+    font-size: 18px;
+    min-width: 100px;
+}
